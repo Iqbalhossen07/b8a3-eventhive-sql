@@ -6,6 +6,11 @@ Relational database schema design, Entity Relationship Diagram (ERD), and Postgr
 
 EventHive allows users to browse events, reserve multiple tickets per booking with seat-capacity validation, and cancel bookings while preserving full booking history. Monetary totals are captured at booking time so later ticket price updates do not alter historical booking records.
 
+## ERD Links
+
+- **Interactive ERD (diagrams.net):** [View Interactive Diagram](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=eventhive-erd.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1EEOH61bkGdIq_pTjcn0N_keUjH6pIAeK%26export%3Ddownload)
+- **ERD PDF (Google Drive):** [View PDF Diagram](https://drive.google.com/drive/folders/1XEZ4jAIeq2UnakKYA8cKVzOWhg31XxVb?usp=sharing)
+
 ## Tables & Constraints
 
 ### 1. `users`
